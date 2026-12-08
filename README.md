@@ -2,6 +2,8 @@
 
 A simple Student Management System built with **Python** and **Streamlit**. It helps you keep student records in one place through an easy web interface.
 
+🔗 **Live Demo:** [Click here to open the app](https://student-management-system-k4knzxe69rwwf8zsh6vkam.streamlit.app/)
+
 ## Features
 
 - ➕ Add a new student
